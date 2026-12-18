@@ -140,7 +140,7 @@ fi
 Read `pyproject.toml` and verify these fields exist and are correct:
 
 - `[project]`: name, version, description, readme, authors, requires-python
-- `license` field matches the LICENSE file (GPLv3)
+- `license` field matches the LICENSE file (BSD-3-Clause)
 - `classifiers` include: Development Status, License, Python version, Topic
 - `keywords` are present and relevant
 - `[project.urls]`: Homepage, Repository, Issues
