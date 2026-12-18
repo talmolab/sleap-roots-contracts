@@ -3,13 +3,14 @@ name = "sleap-roots-contracts"
 version = "0.1.0a9"
 description = "Shared result + provenance contract for the sleap-roots <-> Bloom pipeline."
 readme = "README.md"
-license = "GPL-3.0-or-later"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
 authors = [{ name = "eberrigan", email = "eberrigan@salk.edu" }]
 requires-python = ">=3.11"
 keywords = ["sleap", "roots", "phenotyping", "provenance", "contract"]
 classifiers = [
     "Development Status :: 3 - Alpha",
-    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+    "License :: OSI Approved :: BSD License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.11",
     "Topic :: Scientific/Engineering",

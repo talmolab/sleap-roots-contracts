@@ -8,6 +8,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Licence changed from GPL-3.0-or-later to BSD-3-Clause, matching sleap-roots and
+  sleap-roots-analyze. Updated in `LICENSE` and `pyproject.toml` (licence expression
+  and classifier; `license-files` now ships `LICENSE` in the wheel and sdist, as
+  clause 2 requires). Releases up to and including 0.1.0a9 remain under
+  GPL-3.0-or-later.
+
 ## [0.1.0a9] - 2026-09-22 (Pre-release)
 
 ### Added
